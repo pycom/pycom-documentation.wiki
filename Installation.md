@@ -1,4 +1,4 @@
-# Pycom Documentation Wiki
+# Installing and Running Pycom Docs
 
 These instructions are designed to guide a user wishing to deploy these docs locally or contribute to the official documentation.
 
